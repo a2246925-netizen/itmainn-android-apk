@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="اطمئنّ">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0D38C" />
+      <stop offset="55%" stop-color="#D4AF5A" />
+      <stop offset="100%" stop-color="#A67C2E" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#0F5132" />
+  <g transform="translate(256 256)" fill="none" stroke="url(#gold)" stroke-width="16" stroke-linejoin="miter">
+    <rect x="-98" y="-98" width="196" height="196" />
+    <rect x="-98" y="-98" width="196" height="196" transform="rotate(45)" />
+  </g>
+  <path
+    d="M286 168c-52 8-92 53-92 108 0 60 49 109 109 109 29 0 55-11 75-30-16 8-35 12-55 12-58 0-105-47-105-105 0-43 26-80 68-94z"
+    fill="url(#gold)"
+  />
+</svg>

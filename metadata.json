@@ -1,0 +1,6 @@
+{
+  "name": "سكينة — أذكار الصباح والمساء",
+  "description": "تطبيق أذكار الصباح والمساء وأذكار المسلم اليومية مع عداد تفاعلي ومسبحة إلكترونية ووضع تركيز هادئ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

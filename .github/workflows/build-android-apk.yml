@@ -46,7 +46,8 @@ jobs:
         run: npx cap sync android
 
       - name: Build debug APK
-        run: chmod +x gradlew && ./gradlew assembleDebug 
+        run: cd android && ([ -f ./gradlew ] && chmod +x gradlew && ./gradlew assembleDebug || gradle assembleDebug)
+ 
         
 
       - name: Upload APK artifact
